@@ -16,6 +16,8 @@ Welcome to the study wiki!
   * 용어2-1
 # 문서링크
 [Test](https://github.com/jihyeon295/study)
+
 [미생성 문서](https://github.com/jihyeon295/study/wiki/미생성)
+
 [[미생성 문서2]]
 
